@@ -30,14 +30,14 @@ The app uses a **machine learning model** trained on a **Kaggle heart disease da
 
 ## 📂 Project Structure
 heart_disease_prediction/
-│
-├── app.py # Streamlit frontend and model integration
-├── train_model.py # Script for training and saving the ML model
-├── knn_heart_model.pkl # Trained ML model
-├── heart_scaler.pkl # Scaler for feature scaling
-├── heart_columns.pkl # Expected columns for model input
-├── requirements.txt # Required Python packages
-└── README.md # Project documentation
+- │
+- ├── app.py # Streamlit frontend and model integration
+- ├── train_model.py # Script for training and saving the ML model
+- ├── knn_heart_model.pkl # Trained ML model
+- ├── heart_scaler.pkl # Scaler for feature scaling
+- ├── heart_columns.pkl # Expected columns for model input
+- ├── requirements.txt # Required Python packages
+- └── README.md # Project documentation
 
 ---
 
